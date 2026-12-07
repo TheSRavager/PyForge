@@ -24,7 +24,6 @@ https://pyforge.bytsr.workers.dev/
 - HTML
 - CSS
 - JavaScript
-- Python
 - Pyodide
 - WebAssembly
 
